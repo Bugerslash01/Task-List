@@ -1,0 +1,273 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+}
+
+html{
+    overflow: hidden;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+body{
+    box-sizing: border-box;
+    height: 100vh;
+    background-color: slateblue;
+    color: #eeeeee;
+    display: flex;
+    overflow: hidden;
+}
+
+button:active{
+    opacity: 70%;
+    transition: cubic-bezier(0.86, 0, 0.07, 1);
+}
+
+h1,
+h2,
+h3{
+    font-family: 'Outfit';
+    font-weight: 400;
+}
+
+.screens{
+    font-family: 'Nunito' sans-serif;
+    display: flex;
+    align-content: center;
+    height: 100vh;
+    width: 300vw;
+    /* background-color: rgb(68, 68, 68); */
+    background-image: linear-gradient(to bottom, slateblue, slateblue, blueviolet, slateblue);
+    image-rendering: optimizeSpeed;
+    scroll-behavior: smooth;
+    transition: .3s;
+    gap: 0px;
+    transition: .3s cubic-bezier(0.86, 0, 0.07, 1);
+    /* transform: translateX(-100vw); */
+}
+
+/* Tela 1 */
+
+.main1{
+    /* border: 2px solid rgb(140, 131, 197); */
+    border-radius: 30px;
+    padding: 10px 5px;
+    width: 90%;
+    height: 80%;
+    margin: auto;
+}
+
+#screen1,
+#screen2,
+#screen3{
+    width: 100vw;
+}
+
+#screen1{
+    background-color: transparent;
+    align-content: space-evenly;
+}
+
+#screen2{
+    position: relative;
+    background-color: slateblue;
+}
+
+#screen3{
+    background-color: blueviolet;
+    align-content: space-evenly;
+}
+
+.sup1{
+    /* border: 1px solid #000; */
+    text-align: center;
+    margin-bottom: 50%;
+}
+
+.sup1 span{
+    font-size: 60px;
+}
+
+.sub1{
+    /* border: 1px solid #000; */
+    text-align: center;
+}
+
+.sub1 button{
+    padding: 14px 24px;
+    width: 80%;
+    color: rgb(79, 64, 177);
+    font-weight: bold;
+    border: 2px solid transparent;
+    border-radius: 16px;
+}
+
+.sub1 button:active{
+    opacity: 100%;
+    background-color: transparent;
+    border: 2px solid #eeeeee;
+    color: #ffffff;
+}
+
+
+/* Tela 2 */
+
+
+.main2{
+    /* border: 2px solid rgb(140, 131, 197); */
+    position: relative;
+    border-radius: 30px;
+    padding: 10px 5px;
+    width: 90%;
+    height: 90%;
+    margin: auto;
+}
+
+.sup2{
+    display: flex;
+    gap: 14px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+
+.leftSup button{
+    padding: 8px 9px;
+    border-radius: 50%;
+    background-color: #e1e0e62f;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    border: 1px solid #e7e7e7;
+    color: #e7e7e7;
+}
+
+.sup2 button span{
+    font-size: 20px;
+}
+
+.titlePage{
+    /* border: 1px solid #000; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.selecter{
+    background-color: transparent;
+    border-bottom: 2px solid #eeeeee;
+    color: #0d0086;
+    padding: 4px;
+    /* border-radius: 10px; */
+}
+
+.listCard{
+    display: flex;
+    justify-content: space-between;
+    background-color: #e7e7e7;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    color: slateblue;
+    font-weight: bold;
+    margin-bottom: 15px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.listCard p{
+    font-size: 18px;
+}
+
+.sub2.off{
+    display: flex;
+    background-color: #eeeeee;
+    border-radius: 30px;
+    position: fixed;
+    width: 300px;
+    padding: 5px 8px;
+    gap: 2px;
+    text-align: center;
+    align-items: center;
+    bottom: 2%;
+    right: 50%;
+    transform: translateX(50%);
+    align-content: center;
+    justify-content: space-evenly;
+    display: none;
+}
+
+.sub2.on{
+    display: flex;
+    background-color: #eeeeee;
+    border-radius: 30px;
+    position: fixed;
+    width: 300px;
+    padding: 5px 8px;
+    gap: 2px;
+    text-align: center;
+    align-items: center;
+    bottom: 2%;
+    right: 50%;
+    transform: translateX(50%);
+    align-content: center;
+    justify-content: space-evenly;
+    display: none;
+}
+
+.sub2 button{
+    border-radius: 50%;
+    padding: 10px 12px;
+    font-size: 22px;
+    background-color: transparent;
+    margin: auto 5px;
+}
+
+.sub2 button.edit{
+    padding: 14px 16px;
+    font-size: 22px;
+    background-color: slateblue;
+    color: #eeeeee;
+}
+
+
+/* Tela 3 */
+
+.main3{
+    /* border: 2px solid rgb(140, 131, 197); */
+    border-radius: 30px;
+    padding: 10px 5px;
+    width: 90%;
+    height: 90%;
+    margin: auto;
+}
+
+.sup3{
+    /* border: 1px solid #000; */
+    text-align: center;
+    margin-bottom: 2%;
+}
+
+.sup3 span{
+    font-size: 20px;
+}
+
+.leftSup{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    /* border: 1px solid #000; */
+}
+
+.listArea{
+    background-color: rgb(137, 79, 230);
+    border-radius: 20px;
+    margin-top: 2%;
+    height: 60%;
+    padding: 10px;
+    overflow-y: auto;
+    text-align: center;
+}

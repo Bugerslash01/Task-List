@@ -1,0 +1,5 @@
+Poppins (títulos) + Inter (texto)
+
+Outfit (títulos) + Nunito (texto)
+
+Rubik (títulos) + Open Sans (texto)

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="To-Do Inteligente">
+    <meta name="keywords"
+        content="To-Do Inteligente, To-Do, Inteligente, To-Do List, To-Do List Inteligente, To-Do List Inteligente">
+    <meta name="author" content="Lengui N. Kuanzambi">
+    <meta name="robots" content="index, follow">
+    <meta name="google" content="notranslate">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="icons/css/materialdesignicons.min.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+    <title>Task List</title>
+</head>
+
+<body>
+    <div class="screens" id="screens">
+        <!-- Início da tela 1 -->
+        <div id="screen1">
+            <section class="main1">
+                <div class="sup1">
+                    <span class="mdi mdi-format-list-checks"
+                        style="border: 2px solid #eeeeee; border-radius: 50%; padding: 5px 7px;"></span>
+                    <br><br>
+                    <h1>Organize suas suas tarefas de forma Inteligente</h1>
+                </div>
+                <br>
+                <div class="sub1">
+                    <button id="bntComecar">Começar Agora</button>
+                </div>
+            </section>
+        </div>
+        <!-- Fim da tela 1 -->
+
+        <!-- Início da tela 2 -->
+
+        <div id="screen2">
+            <section class="main2">
+                <div class="sup2">
+                    <div class="txtName">
+                        <div class="sup" style="display: flex; align-items: center; gap: 10px;">
+                            <span class="mdi mdi-format-list-checks" style="font-size: 50px;"></span>
+                            <h2>Task List</h2>
+                        </div>
+                    </div>
+                </div>
+                <br><br>
+                <div class="titlePage">
+                    <div class="txtTitle">
+                        <h3><span class="mdi mdi-format-list-text"></span> Minhas Tarefas</h3>
+                    </div>
+                    <div class="categorieT">
+                        <select name="Taskcategories" id="TCs" class="selecter">
+                            <option value="todas" class="opt">Todas</option>
+                            <option value="pendentes" class="opt">Pendentes</option>
+                            <option value="adiadas" class="opt">Adiadas</option>
+                            <option value="finalizadas" class="opt">Finalizadas</option>
+                        </select>
+                    </div>
+                </div>
+
+                <footer class="sub2 off" id="foot">
+                    <button>
+                        <span class="mdi mdi-home-outline" style="color: slateblue;"></span>
+                        <!-- <h5>Inicio</h5> -->
+                    </button>
+                    <!--  -->
+                    <button class="bntFloater" id="bntNewTask">
+                        <span class="mdi mdi-flag-variant-outline"></span>
+                        <!-- <h5>Metas</h5> -->
+                    </button>
+                    <!--  -->
+                    <button class="edit" id="bntEdit">
+                        <span class="mdi mdi-pencil-outline"></span>
+                        <!-- <h5>Nova tarefa</h5> -->
+                    </button>
+                    <!--  -->
+                    <button>
+                        <span class="mdi mdi-share-variant-outline"></span>
+                    </button>
+                    <!--  -->
+                    <button>
+                        <span class="mdi mdi-cog-outline"></span>
+                        <!-- <h5>configurações</h5> -->
+                    </button>
+                </footer>
+            </section>
+        </div>
+
+        <!-- Fim da tela 2 -->
+
+        <!-- Início da tela 3 -->
+
+        <div id="screen3">
+            <section class="main3">
+                <div class="sup3">
+                    <div class="leftSup">
+                        <button id="bntVoltar"><span class="mdi mdi-arrow-left"></span></button>
+                    </div>
+                    <br><br>
+                    <h1>Comece criando sua primeira <strong>tarefa</strong></h1>
+                </div>
+                <br>
+                <div class="listArea">
+                    <br>
+                    <p> Sua lista está vázia (adicione uma nova tarefa)</p>
+                    <!-- <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div>
+                    <div class="listCard" id="">
+                        <div class="txtTask">
+                            <p>Sua tarefa</p>
+                        </div>
+                        <div class="statusTask">
+                            <input type="checkbox" name="task" id="">
+                        </div>
+                    </div> -->
+
+
+                </div>
+            </section>
+        </div>
+
+        <!-- Fim da tela 3 -->
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
